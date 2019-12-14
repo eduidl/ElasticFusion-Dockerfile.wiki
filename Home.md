@@ -1,4 +1,4 @@
-Welcome to the ElasticFusion-Dockerfile wiki!
+Memo
 
 ``````diff
 diff --git a/Core/src/Utils/GPUConfig.h b/Core/src/Utils/GPUConfig.h
